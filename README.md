@@ -1,3 +1,5 @@
+#Project details
+Utilizing React to create an AlertButton component with passed props to practice execution of specific event logic
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
